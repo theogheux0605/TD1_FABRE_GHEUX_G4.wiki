@@ -8,7 +8,7 @@
 {| class="wikitable" align="right"
 ! <b><u>KFC</u></b>
 |-
-| [[https://logo-marque.com/wp-content/uploads/2020/04/KFC-Logo.png|width=250px|height=150px|KFC]]
+| [[https://logo-marque.com/wp-content/uploads/2020/04/KFC-Logo.png|width=240px|height=150px|KFC]]
 |}
 
 <b>PFK (Poulet Frit Kentucky)</b>, de son nom original <b>KFC (Kentucky Fried Chicken)</b> 
