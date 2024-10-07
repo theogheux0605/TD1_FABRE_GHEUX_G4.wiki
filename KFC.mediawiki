@@ -45,10 +45,15 @@ Voici la naissance de KFC, aujourd'hui connu par le monde entier.
 
 ==== <u><i>LES INCONTOURNABLES</i></u> ====
 
+1. Le Double Stacker
+2. Le Tower
+3. Le Colonel
+4. Le Frenchy
+
 
 === • <u>Dates importantes</u> ===
 <br>
-{| class="date" align="center"
+{| class="date"
 ! <u>Évènement</u> || <u>Date</u>
 |-
 ! Création de l'enseigne || 1939
