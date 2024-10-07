@@ -4,8 +4,8 @@
 
 
 
-{| class="wikitable" align="right" padding=
-! Logo KFC <br> [[https://logo-marque.com/wp-content/uploads/2020/04/KFC-Logo.png|width=240px|height=130px|KFC]] 
+{| class="wikitable" align="right" 
+! <u>Logo KFC</u> <br><br> [[https://logo-marque.com/wp-content/uploads/2020/04/KFC-Logo.png|width=240px|height=130px|KFC]] 
 |-
 ! Création : <i>1939</i>
 <br>
