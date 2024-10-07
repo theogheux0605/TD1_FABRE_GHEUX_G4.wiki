@@ -45,9 +45,6 @@ Voici la naissance de KFC, aujourd'hui connu par le monde entier.
 
 ==== <u><i>LES INCONTOURNABLES</i></u> ====
 
-{| class="burger1" align="right" 
-! Le double Stacker <br> [[https://images.openfoodfacts.org/images/products/200/000/011/6553/front_fr.4.full.jpg|width=170px|height=130px]]
-|}
 
 • 1. Le Double Stacker 
 
@@ -56,6 +53,10 @@ Voici la naissance de KFC, aujourd'hui connu par le monde entier.
 2. Le Tower
 3. Le Colonel
 4. Le Frenchy
+
+{| class="burger1" align="right" 
+! Le double Stacker <br> [[https://images.openfoodfacts.org/images/products/200/000/011/6553/front_fr.4.full.jpg|width=170px|height=130px]]
+|}
 
 
 === • <u>Dates importantes</u> ===
