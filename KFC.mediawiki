@@ -44,6 +44,18 @@ Voici la naissance de KFC, aujourd'hui connu par le monde entier.
 === • <u>Produits</u> ===
 
 
+=== • <u>Dates importantes</u> ===
+{| class="date"
+! Évènement || Date
+|-
+! Création de l'enseigne || 1939
+|- 
+! Lancement du réseau de franchise || 1952
+|-
+! Implantation du réseau en France || 1991
+|}
+
+
 
 
 
