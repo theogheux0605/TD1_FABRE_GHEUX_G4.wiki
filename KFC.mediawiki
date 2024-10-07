@@ -3,15 +3,18 @@
 == Présentation ==
 
 
-<div style="float: right; margin-left: 10px;">
-{| class="tab"
-! date
+
+
+{| class="wikitable" align="right"
+! <b><u>KFC</u></b>
 |-
-! 1900
+| Élément 1 
 |}
 
 <b>PFK (Poulet Frit Kentucky)</b>, de son nom original <b>KFC (Kentucky Fried Chicken)</b> est une chaîne américaine de restauration rapide fondée au XXe siècle par Harland Sanders et spécialisée dans la cuisine du poulet frit. Il s'agit d'une chaine qui appartient à la multinationale américaine Yum! Brands.
 
+
+</div>
 
 == Histoire ==
 
@@ -23,5 +26,5 @@
 
 [https://www.yum.com/wps/portal/yumbrands/Yumbrands/ Yum! Brands]
 
-
+[[https://logos-download.com/wp-content/uploads/2016/03/KFC_Logo_2018.png|100px]]
 
