@@ -1,12 +1,5 @@
 = KFC =
 
-PFK (Poulet Frit Kentucky), plus communément 
+<b>PFK (Poulet Frit Kentucky)</b>, de son nom original <b>KFC (Kentucky Fried Chicken)</b> est une chaîne américaine de restauration rapide spécialisée la cuisine du poulet frit. [[https://fr.wikipedia.org/wiki/Kentucky_Fried_Chicken|texte du lien]]
 
 
-
-
-{| class="tab" align="right"
-! date
-|- 
-! 1992
-|}
