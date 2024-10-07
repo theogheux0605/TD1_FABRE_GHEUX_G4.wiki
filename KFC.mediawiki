@@ -1,5 +1,27 @@
 = KFC =
 
-<b>PFK (Poulet Frit Kentucky)</b>, de son nom original <b>KFC (Kentucky Fried Chicken)</b> est une chaîne américaine de restauration rapide spécialisée la cuisine du poulet frit. [[https://fr.wikipedia.org/wiki/Kentucky_Fried_Chicken|texte du lien]]
+== Présentation ==
+
+
+<div style="float: right; margin-left: 10px;">
+{| class="tab"
+! date
+|-
+! 1900
+|}
+
+<b>PFK (Poulet Frit Kentucky)</b>, de son nom original <b>KFC (Kentucky Fried Chicken)</b> est une chaîne américaine de restauration rapide fondée au XXe siècle par Harland Sanders et spécialisée dans la cuisine du poulet frit. Il s'agit d'une chaine qui appartient à la multinationale américaine Yum! Brands.
+
+
+== Histoire ==
+
+
+
+== Produits ==
+
+
+
+[[https://www.yum.com/wps/portal/yumbrands/Yumbrands/ | Yum! Brands]]
+
 
 
