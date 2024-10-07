@@ -47,11 +47,11 @@ Voici la naissance de KFC, aujourd'hui connu par le monde entier.
 
 
 • 1. [https://fr.openfoodfacts.org/produit/2000000116553/double-stacker-kfc <i>Le Double Stacker</i>]
-<br>
+<br><br>
 • 2. Le Tower
-<br>
+<br><br>
 • 3. Le Colonel
-<br>
+<br><br>
 • 4. Le Frenchy
 
 
