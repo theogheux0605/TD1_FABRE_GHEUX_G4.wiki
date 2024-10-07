@@ -1,6 +1,6 @@
 = KFC =
 
-== Présentation ==
+=== • Présentation ===
 
 
 
@@ -24,21 +24,11 @@ est une chaîne américaine de restauration rapide fondée au XXe siècle par Ha
 <br>
 <br>
 
+=== • Histoire ===
+==== <i>Harland Sanders</i> ====
+Harland David Sanders, connu sous le nom de "colonnel Sanders", est l’homme qui a créé KFC. Dès son enfance, Harland Sanders découvre son enthousiasme pour la cuisine, les repas faits main et la cuisine traditionnelle des États du Sud des <br> États-Unis
 
-
-
-
-
-
-
-
-
-
-
-a
-== Histoire == 
-
-== Produits ==
+=== • Produits ===
 
 
 
