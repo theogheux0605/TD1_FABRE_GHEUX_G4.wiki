@@ -54,7 +54,7 @@ Le Double Stacker de KFC est un burger généreux composé de deux filets de pou
 
 
 {| class="burger" align="right" style="border: none"
-! [[https://images.openfoodfacts.org/images/products/200/000/011/6553/front_fr.4.full.jpg|width=220px|height=160px]]
+! [[https://images.openfoodfacts.org/images/products/200/000/011/6553/front_fr.4.full.jpg|width=225px|height=160px]]
 |}
 
 • 2. [https://www.kfc.fr/notre-carte/produits-a-l-unite/tower-spicy <i>Le Tower</i>] :
