@@ -45,7 +45,7 @@ Voici la naissance de KFC, aujourd'hui connu par le monde entier.
 
 ==== <u><i>LES PLUS CÉLÈBRES</i></u> ====
 
-{| class="burger" align="right" style="border: none;"
+{| class="burger" align="right" style="border: none"
 ! [[https://images.openfoodfacts.org/images/products/200/000/011/6553/front_fr.4.full.jpg|width=240px|height=170px]]
 |}
 <br>
