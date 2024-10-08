@@ -45,7 +45,9 @@ Voici la naissance de KFC, aujourd'hui connu par le monde entier.
 
 ==== <u><i>LES PLUS CÉLÈBRES</i></u> ====
 
- [[https://images.openfoodfacts.org/images/products/200/000/011/6553/front_fr.4.full.jpg|width=240px|height=170px]]
+{| class="burger" align="right" style="border: none"
+! [[https://images.openfoodfacts.org/images/products/200/000/011/6553/front_fr.4.full.jpg|width=240px|height=170px]]
+|}
 
 <br>
 • 1. [https://fr.openfoodfacts.org/produit/2000000116553/double-stacker-kfc <i>Le Double Stacker</i>]
