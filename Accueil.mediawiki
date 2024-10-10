@@ -1,4 +1,4 @@
 = <u>BIENVENUE</u> !=
 
 
-=== Veuillez bien accéder à la page Wiki de FABRE Alexis et GHEUX Théo [https://github.com/theogheux0605/TD1_FABRE_GHEUX_G4/wiki/KFC-(MediaWiki) en cliquant ici]. ===
+=== Veuillez bien accéder à la page Wiki de FABRE Alexis et GHEUX Théo depuis la table des matières ci-contre ou en [https://github.com/theogheux0605/TD1_FABRE_GHEUX_G4/wiki/KFC-(MediaWiki) en cliquant ici]. ===
